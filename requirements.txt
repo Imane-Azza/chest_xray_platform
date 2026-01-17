@@ -1,0 +1,10 @@
+streamlit
+tensorflow==2.19.0
+opencv-python
+numpy
+pillow<12
+matplotlib
+fpdf
+google-generativeai
+scikit-image
+python-dotenv
